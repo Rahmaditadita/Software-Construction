@@ -4,7 +4,7 @@ const mediaHandler = require('./handler/media');
 
 
 router.post('/', mediaHandler.create);
-router.getAll('/', mediaHandler.getAll);
+router.get('/', mediaHandler.getAll);
 router.delete('/:id', mediaHandler.destroy);
 
 module.exports =router;

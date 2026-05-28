@@ -5,5 +5,5 @@ const destroy = require('./destroy');
 module.exports = {
     create,
     getAll,
-    del
+    destroy
 }

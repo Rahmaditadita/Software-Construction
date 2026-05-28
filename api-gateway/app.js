@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 const createError = require('http-errors');
 const express = require('express');
 const path = require('path');
@@ -6,6 +8,7 @@ const logger = require('morgan');
 const mediaRouter = require('./routes/media');
 const indexRouter = require('./routes/index');
 const usersRouter = require('./routes/users');
+const mentorRouter = require('./routes/mentors');
 
 const app = express();
 
@@ -22,6 +25,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/media', mediaRouter);
+app.use('/mentors', mentorRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
